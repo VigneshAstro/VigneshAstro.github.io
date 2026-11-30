@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-24'
+  last_updated: '2026-11-30'
   scholar_user_id: 7xSicYwAAAAJ
 papers:
   7xSicYwAAAAJ:0EnyYjriUFMC:
@@ -47,7 +47,7 @@ papers:
     title: Quantifying thermal water dissociation in the dayside photosphere of WASP-121 b using NIRPS
     year: '2025'
   7xSicYwAAAAJ:IWHjjKOFINEC:
-    citations: 62
+    citations: 63
     title: 'NIRPS joining HARPS at ESO 3.6 m: on-sky performance and science objectives'
     year: '2025'
   7xSicYwAAAAJ:IjCSPb-OGe4C:
@@ -63,7 +63,7 @@ papers:
     title: An Earth-sized Planet around an M5 Dwarf Star at 22 pc
     year: '2023'
   7xSicYwAAAAJ:L8Ckcad2t8MC:
-    citations: 22
+    citations: 23
     title: NIRPS detection of delayed atmospheric escape from the warm and misaligned Saturn-mass exoplanet WASP-69 b
     year: '2025'
   7xSicYwAAAAJ:LkGwnXOMwfcC:
@@ -71,7 +71,7 @@ papers:
     title: 'Toi-1442 b and toi-2445 b: two ultra-short period superearths around m dwarfs'
     year: '2022'
   7xSicYwAAAAJ:M3NEmzRMIkIC:
-    citations: 4
+    citations: 5
     title: 'The breaking of cold traps and onset of titanium in ultra-hot Jupiter atmospheres: WASP-189b in context'
     year: '2026'
   7xSicYwAAAAJ:MXK_kJrjxJIC:
@@ -91,7 +91,7 @@ papers:
     title: 'VizieR Online Data Catalog: Proxima+ Gl581 activity-sensitive lines (Gomes da Silva+, 2025)'
     year: '2025'
   7xSicYwAAAAJ:RHpTSmoSYBkC:
-    citations: 25
+    citations: 24
     title: A complex structure of escaping helium spanning more than half the orbit of the ultra-hot Jupiter WASP-121 b
     year: '2025'
   7xSicYwAAAAJ:TQgYirikUcIC:
@@ -107,7 +107,7 @@ papers:
     title: "Limits on the Spin\u2013Orbit Angle and Atmospheric Escape for the 22 Myr Old Planet AU Mic b"
     year: '2020'
   7xSicYwAAAAJ:UebtZRa9Y70C:
-    citations: 28
+    citations: 29
     title: A super-Earth orbiting near the inner edge of the habitable zone around the M4. 5 dwarf Ross 508
     year: '2022'
   7xSicYwAAAAJ:WF5omc3nYNoC:
@@ -139,7 +139,7 @@ papers:
     title: Absence of extended atmospheres in low-mass star radius-gap planets
     year: '2023'
   7xSicYwAAAAJ:_Qo2XoVZTnwC:
-    citations: 5
+    citations: 6
     title: 'Sibling sub-Neptunes around sibling M dwarfs: TOI-521 and TOI-912'
     year: '2026'
   7xSicYwAAAAJ:_kc_bZDykSQC:
@@ -151,7 +151,7 @@ papers:
     title: 'NIRPS first light and early science: breaking the 1 m/s RV precision barrier at infrared wavelengths'
     year: '2024'
   7xSicYwAAAAJ:bEWYMUwI8FkC:
-    citations: 4
+    citations: 5
     title: NIRPS tightens the mass estimate of GJ 3090 b and detects a planet near the stellar rotation period
     year: '2026'
   7xSicYwAAAAJ:blknAaTinKkC:
