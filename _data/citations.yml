@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-30'
+  last_updated: '2026-12-07'
   scholar_user_id: 7xSicYwAAAAJ
 papers:
   7xSicYwAAAAJ:0EnyYjriUFMC:
@@ -47,7 +47,7 @@ papers:
     title: Quantifying thermal water dissociation in the dayside photosphere of WASP-121 b using NIRPS
     year: '2025'
   7xSicYwAAAAJ:IWHjjKOFINEC:
-    citations: 63
+    citations: 65
     title: 'NIRPS joining HARPS at ESO 3.6 m: on-sky performance and science objectives'
     year: '2025'
   7xSicYwAAAAJ:IjCSPb-OGe4C:
@@ -107,7 +107,7 @@ papers:
     title: "Limits on the Spin\u2013Orbit Angle and Atmospheric Escape for the 22 Myr Old Planet AU Mic b"
     year: '2020'
   7xSicYwAAAAJ:UebtZRa9Y70C:
-    citations: 29
+    citations: 30
     title: A super-Earth orbiting near the inner edge of the habitable zone around the M4. 5 dwarf Ross 508
     year: '2022'
   7xSicYwAAAAJ:WF5omc3nYNoC:
@@ -135,7 +135,7 @@ papers:
     title: Hydride ion continuum hides absorption signatures in the NIRPS near-infrared transmission spectrum of the ultra-hot gas giant WASP-189b
     year: '2025'
   7xSicYwAAAAJ:Zph67rFs4hoC:
-    citations: 20
+    citations: 22
     title: Absence of extended atmospheres in low-mass star radius-gap planets
     year: '2023'
   7xSicYwAAAAJ:_Qo2XoVZTnwC:
@@ -147,11 +147,11 @@ papers:
     title: 'The mass of TOI-519 b: A close-in giant planet transiting a metal-rich mid-M dwarf'
     year: '2023'
   7xSicYwAAAAJ:aqlVkmm33-oC:
-    citations: 32
+    citations: 33
     title: 'NIRPS first light and early science: breaking the 1 m/s RV precision barrier at infrared wavelengths'
     year: '2024'
   7xSicYwAAAAJ:bEWYMUwI8FkC:
-    citations: 5
+    citations: 6
     title: NIRPS tightens the mass estimate of GJ 3090 b and detects a planet near the stellar rotation period
     year: '2026'
   7xSicYwAAAAJ:blknAaTinKkC:
@@ -187,11 +187,11 @@ papers:
     title: 'VizieR Online Data Catalog: TOI-521 and TOI-912 RV datasets (Lacedelli+, 2026)'
     year: '2025'
   7xSicYwAAAAJ:j3f4tGmQtD8C:
-    citations: 21
+    citations: 20
     title: Continuous helium absorption from both the leading and trailing tails of WASP-107 b
     year: '2026'
   7xSicYwAAAAJ:k_IJM867U9cC:
-    citations: 11
+    citations: 13
     title: Super-Earth masses and stellar abundances from NIRPS reveal tentative evidence for water-rich formation around M dwarfs
     year: '2026'
   7xSicYwAAAAJ:mB3voiENLucC:
@@ -207,7 +207,7 @@ papers:
     title: 'The mass of TOI-1883 b: A low-density super-Neptune in the ridge regime transiting an early-M dwarf'
     year: '2026'
   7xSicYwAAAAJ:qUcmZB5y_30C:
-    citations: 41
+    citations: 43
     title: 'Diving into the planetary system of Proxima with NIRPS: Breaking the metre per second barrier in the infrared'
     year: '2025'
   7xSicYwAAAAJ:qxL8FJ1GzNcC:
