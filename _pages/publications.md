@@ -9,7 +9,7 @@ nav_order: 3
 
 <!-- _pages/publications.md -->
 
-Updated **24 November 2026**. Publications are organized by publication type and authorship, with recent work first. Links to NASA ADS, arXiv, and the DOI or publisher page appear below each citation. For a continuously updated record, see
+Updated **18 December 2026**. Publications are organized by publication type and authorship, with recent work first. Links to NASA ADS, arXiv, and the DOI or publisher page appear below each citation. For a continuously updated record, see
 [NASA ADS](https://ui.adsabs.harvard.edu/search/q=author%3A%22Krishnamurthy%2C%20Vigneshwaran%22&sort=date%20desc%2C%20bibcode%20desc&p_=0) or
 [Google Scholar](https://scholar.google.com/citations?user=7xSicYwAAAAJ).
 
