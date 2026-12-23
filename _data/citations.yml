@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-07'
+  last_updated: '2026-12-23'
   scholar_user_id: 7xSicYwAAAAJ
 papers:
   7xSicYwAAAAJ:0EnyYjriUFMC:
@@ -15,7 +15,7 @@ papers:
     title: 'VizieR Online Data Catalog: LP 890-9 (TOI-4306) light curves and RVs (Delrez+, 2022)'
     year: '2022'
   7xSicYwAAAAJ:4JMBOYKVnBMC:
-    citations: 12
+    citations: 14
     title: 'NIRPS and TESS reveal a peculiar system around the M dwarf TOI-756: A transiting sub-Neptune and a cold eccentric giant'
     year: '2025'
   7xSicYwAAAAJ:4TOpqqG69KYC:
@@ -27,7 +27,7 @@ papers:
     title: 'NIR observation of TOI-1235b, GJ 9827b and GJ 9827d: Absence of extended atmosphere in the radius-gap planets'
     year: '2022'
   7xSicYwAAAAJ:7PzlFSSx8tAC:
-    citations: 6
+    citations: 7
     title: 'The mass of TOI-654 b: A short-period sub-Neptune transiting a mid-M dwarf'
     year: '2025'
   7xSicYwAAAAJ:8k81kl-MbHgC:
@@ -39,15 +39,15 @@ papers:
     title: IRD and HPF spectra of TRAPPIST-1b, e and f
     year: '2021'
   7xSicYwAAAAJ:BqipwSGYUEgC:
-    citations: 0
+    citations: 1
     title: 'Night-sky emission correction techniques for high-resolution spectroscopy: Demonstration with NIRPS'
     year: '2026'
   7xSicYwAAAAJ:HDshCWvjkbEC:
-    citations: 11
+    citations: 12
     title: Quantifying thermal water dissociation in the dayside photosphere of WASP-121 b using NIRPS
     year: '2025'
   7xSicYwAAAAJ:IWHjjKOFINEC:
-    citations: 65
+    citations: 68
     title: 'NIRPS joining HARPS at ESO 3.6 m: on-sky performance and science objectives'
     year: '2025'
   7xSicYwAAAAJ:IjCSPb-OGe4C:
@@ -71,11 +71,11 @@ papers:
     title: 'Toi-1442 b and toi-2445 b: two ultra-short period superearths around m dwarfs'
     year: '2022'
   7xSicYwAAAAJ:M3NEmzRMIkIC:
-    citations: 5
+    citations: 8
     title: 'The breaking of cold traps and onset of titanium in ultra-hot Jupiter atmospheres: WASP-189b in context'
     year: '2026'
   7xSicYwAAAAJ:MXK_kJrjxJIC:
-    citations: 88
+    citations: 89
     title: Two temperate super-Earths transiting a nearby late-type M dwarf
     year: '2022'
   7xSicYwAAAAJ:NMxIlDl6LWMC:
@@ -90,8 +90,12 @@ papers:
     citations: 0
     title: 'VizieR Online Data Catalog: Proxima+ Gl581 activity-sensitive lines (Gomes da Silva+, 2025)'
     year: '2025'
+  7xSicYwAAAAJ:RGFaLdJalmkC:
+    citations: 0
+    title: Discovery of Two Brown-dwarf Companions around LSPM J1534+ 1800 and LSPM J2043+ 0445 from the Subaru/IRD Strategic Program Combined with\textit {Gaia} Astrometry
+    year: '2026'
   7xSicYwAAAAJ:RHpTSmoSYBkC:
-    citations: 24
+    citations: 25
     title: A complex structure of escaping helium spanning more than half the orbit of the ultra-hot Jupiter WASP-121 b
     year: '2025'
   7xSicYwAAAAJ:TQgYirikUcIC:
@@ -103,11 +107,11 @@ papers:
     title: Observations of Spectroscopic Transits for the TRAPPIST-1 System with High-resolution Near-Infrared Spectroscopy
     year: '2021'
   7xSicYwAAAAJ:UeHWp8X0CEIC:
-    citations: 54
+    citations: 55
     title: "Limits on the Spin\u2013Orbit Angle and Atmospheric Escape for the 22 Myr Old Planet AU Mic b"
     year: '2020'
   7xSicYwAAAAJ:UebtZRa9Y70C:
-    citations: 30
+    citations: 31
     title: A super-Earth orbiting near the inner edge of the habitable zone around the M4. 5 dwarf Ross 508
     year: '2022'
   7xSicYwAAAAJ:WF5omc3nYNoC:
@@ -131,7 +135,7 @@ papers:
     title: Nondetection of Helium in the Upper Atmospheres of TRAPPIST-1b, e, and f
     year: '2021'
   7xSicYwAAAAJ:ZeXyd9-uunAC:
-    citations: 17
+    citations: 18
     title: Hydride ion continuum hides absorption signatures in the NIRPS near-infrared transmission spectrum of the ultra-hot gas giant WASP-189b
     year: '2025'
   7xSicYwAAAAJ:Zph67rFs4hoC:
@@ -151,7 +155,7 @@ papers:
     title: 'NIRPS first light and early science: breaking the 1 m/s RV precision barrier at infrared wavelengths'
     year: '2024'
   7xSicYwAAAAJ:bEWYMUwI8FkC:
-    citations: 6
+    citations: 8
     title: NIRPS tightens the mass estimate of GJ 3090 b and detects a planet near the stellar rotation period
     year: '2026'
   7xSicYwAAAAJ:blknAaTinKkC:
@@ -159,7 +163,7 @@ papers:
     title: Research briefing
     year: '2026'
   7xSicYwAAAAJ:e5wmG9Sq2KIC:
-    citations: 24
+    citations: 25
     title: Precise constraints on the energy budget of WASP-121 b from its JWST NIRISS/SOSS phase curve
     year: '2025'
   7xSicYwAAAAJ:eQOLeE2rZwMC:
@@ -167,7 +171,7 @@ papers:
     title: High-resolution NIR observations of TRAPPIST-1b, e and f
     year: '2021'
   7xSicYwAAAAJ:hC7cP41nSMkC:
-    citations: 8
+    citations: 9
     title: Blind search for activity-sensitive lines in the near-infrared using HARPS and NIRPS observations of Proxima and Gl 581
     year: '2025'
   7xSicYwAAAAJ:hMod-77fHWUC:
@@ -187,7 +191,7 @@ papers:
     title: 'VizieR Online Data Catalog: TOI-521 and TOI-912 RV datasets (Lacedelli+, 2026)'
     year: '2025'
   7xSicYwAAAAJ:j3f4tGmQtD8C:
-    citations: 20
+    citations: 22
     title: Continuous helium absorption from both the leading and trailing tails of WASP-107 b
     year: '2026'
   7xSicYwAAAAJ:k_IJM867U9cC:
@@ -206,8 +210,12 @@ papers:
     citations: 0
     title: 'The mass of TOI-1883 b: A low-density super-Neptune in the ridge regime transiting an early-M dwarf'
     year: '2026'
+  7xSicYwAAAAJ:ns9cj8rnVeAC:
+    citations: 0
+    title: TOI-521 and TOI-912 RV datasets
+    year: '2026'
   7xSicYwAAAAJ:qUcmZB5y_30C:
-    citations: 43
+    citations: 47
     title: 'Diving into the planetary system of Proxima with NIRPS: Breaking the metre per second barrier in the infrared'
     year: '2025'
   7xSicYwAAAAJ:qxL8FJ1GzNcC:
